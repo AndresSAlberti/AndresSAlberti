@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Cytometry In R
+
+Location: Laboratory of Immunotechnology of Nucleic Acids, University of Buenos Aires & CONICET, Argentina
+
+My Favorite Fluorophore/Metal-Isotope: BV421
+
+Previous Coding Experience: Basic Python.
+
+What I Hope to Get From This Course: Analyze flow data with open source software.
